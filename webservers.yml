@@ -7,3 +7,4 @@
     - role: njs
     - role: logrotate
     - role: iptables
+    - role: tomcat
