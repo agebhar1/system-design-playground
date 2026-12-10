@@ -1,6 +1,6 @@
 ---
-nginx_version: 1.30.8
-nginx_checksum: sha256:f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1
+nginx_version: 1.30.9
+nginx_checksum: sha256:ac9d2bdee6da1f98e12eedf25775048dab2ca2253a4979f54f0402eaaf414039
 
 njs_version: 1.0.2
 njs_checksum: sha256:84a114499fa6878d3ec52b99c1cf2874a91eb0d915408f418a2b1279519f09ae
